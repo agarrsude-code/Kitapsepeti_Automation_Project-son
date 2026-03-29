@@ -1,1 +1,1 @@
-# Kitapsepeti_Automation_Project-son
+Kitapsepeti.com E-Ticaret Otomasyon Projesi
